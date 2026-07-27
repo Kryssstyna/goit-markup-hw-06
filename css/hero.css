@@ -1,15 +1,12 @@
-/* ================= HERO ================= */
-
 .hero {
   max-width: 320px;
   margin: 0 auto;
   padding: 72px 0;
-  background-color: #2e2f42;
 
+  background-color: #2e2f42;
   background-image:
     linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-    url("../images/hero/mobile/hero-bg.jpg");
-
+    url('../images/hero-bg/mobile/hero-bg.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -23,7 +20,7 @@
 
 .hero-title {
   max-width: 216px;
-  margin-bottom: 72px;
+  margin: 0 auto 72px;
 
   font-weight: 700;
   font-size: 36px;
@@ -43,7 +40,6 @@
   border-radius: 4px;
 
   background-color: #4d5ae5;
-  color: #ffffff;
 
   font-family: inherit;
   font-weight: 500;
@@ -51,6 +47,7 @@
   line-height: 1.5;
   letter-spacing: 0.04em;
 
+  color: #ffffff;
   cursor: pointer;
 
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -63,11 +60,13 @@
 
 /* ================= RETINA MOBILE ================= */
 
-@media screen and (min-resolution: 2dppx) {
+@media screen and (min-resolution: 2dppx),
+  screen and (-webkit-min-device-pixel-ratio: 2),
+  screen and (min-device-pixel-ratio: 2) {
   .hero {
     background-image:
       linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-      url("../images/hero/mobile/hero-bg@2x.jpg");
+      url('../images/hero-bg/mobile/hero-bg2x.png');
   }
 }
 
@@ -80,7 +79,7 @@
 
     background-image:
       linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-      url("../images/hero/tablet/hero-bg.jpg");
+      url('../images/hero-bg/tablet/hero-bg.png');
   }
 
   .hero-title {
@@ -94,11 +93,13 @@
 
 /* ================= RETINA TABLET ================= */
 
-@media screen and (min-width: 768px) and (min-resolution: 2dppx) {
+@media screen and (min-width: 768px) and (min-resolution: 2dppx),
+  screen and (min-width: 768px) and (-webkit-min-device-pixel-ratio: 2),
+  screen and (min-width: 768px) and (min-device-pixel-ratio: 2) {
   .hero {
     background-image:
       linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-      url("../images/hero/tablet/hero-bg@2x.jpg");
+      url('../images/hero-bg/tablet/hero-bg2x.png');
   }
 }
 
@@ -111,7 +112,7 @@
 
     background-image:
       linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-      url("../images/hero/desktop/hero-bg.jpg");
+      url('../images/hero-bg/desk/hero-bg.jpg');
   }
 
   .hero-title {
@@ -121,10 +122,12 @@
 
 /* ================= RETINA DESKTOP ================= */
 
-@media screen and (min-width: 1158px) and (min-resolution: 2dppx) {
+@media screen and (min-width: 1158px) and (min-resolution: 2dppx),
+  screen and (min-width: 1158px) and (-webkit-min-device-pixel-ratio: 2),
+  screen and (min-width: 1158px) and (min-device-pixel-ratio: 2) {
   .hero {
     background-image:
       linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-      url("../images/hero/desktop/hero-bg@2x.jpg");
+      url('../images/hero-bg/desk/hero-bg2x.jpg');
   }
 }
