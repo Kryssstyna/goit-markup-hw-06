@@ -58,6 +58,11 @@
             </li>
           </ul>
         </address>
+        <button class="menu-open-btn" type="button" aria-label="Open menu">
+          <svg class="menu-open-icon" width="24" height="24">
+            <use href="./images/icons-modal.svg#icon-menu"></use>
+          </svg>
+        </button>
       </div>
     </header>
     <!-- #region Header -->
@@ -65,7 +70,7 @@
     <main>
       <!-- region Hero -->
       <section id="hero" class="hero">
-        <div class="container">
+        <div class="container hero-container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
 
           <div class="hero-control">
@@ -345,78 +350,94 @@
           <h2 class="section-title">Our Portfolio</h2>
           <ul class="portfolio-list">
             <li class="portfolio-item">
-              <img
-                class="portfolio-ill"
-                src="./images/portfolio/portfolio.jpg"
-                alt="Banking App"
-                width="360"
-                height="300"
-              />
+              <div class="portfolio-cover-wrap">
+                <img
+                  class="portfolio-ill"
+                  src="./images/portfolio/portfolio.jpg"
+                  alt="Banking App"
+                  width="360"
+                  height="300"
+                />
+              </div>
               <div class="portfolio-content">
                 <h3 class="portfolio-caption">Banking App</h3>
                 <p class="portfolio-desc">App</p>
               </div>
             </li>
             <li class="portfolio-item">
-              <img
-                class="portfolio-ill"
-                src="./images/portfolio/portfolio2.png"
-                alt="Cashless Payment"
-                width="360"
-                height="300"
-              />
+              <div class="portfolio-cover-wrap">
+                <img
+                  class="portfolio-ill"
+                  src="./images/portfolio/portfolio2.png"
+                  alt="Cashless Payment"
+                  width="360"
+                  height="300"
+                />
+                <p class="portfolio-cover-text">
+                  14 Stylish and User-Friendly App Design Concepts with a Bright
+                  Color Palette That Make Mobile Apps Easy to Use.
+                </p>
+              </div>
               <div class="portfolio-content">
                 <h3 class="portfolio-caption">Cashless Payment</h3>
                 <p class="portfolio-desc">Marketing</p>
               </div>
             </li>
             <li class="portfolio-item">
-              <img
-                class="portfolio-ill"
-                src="./images/portfolio/portfolio3.png"
-                alt="Meditation App"
-                width="360"
-                height="300"
-              />
+              <div class="portfolio-cover-wrap">
+                <img
+                  class="portfolio-ill"
+                  src="./images/portfolio/portfolio3.png"
+                  alt="Meditation App"
+                  width="360"
+                  height="300"
+                />
+              </div>
               <div class="portfolio-content">
                 <h3 class="portfolio-caption">Meditation App</h3>
                 <p class="portfolio-desc">App</p>
               </div>
             </li>
             <li class="portfolio-item">
-              <img
-                class="portfolio-ill"
-                src="./images/portfolio/portfolio4.png"
-                alt="Taxi Service"
-                width="360"
-                height="300"
-              />
+              <div class="portfolio-cover-wrap">
+                <img
+                  class="portfolio-ill"
+                  src="./images/portfolio/portfolio4.png"
+                  alt="Taxi Service"
+                  width="360"
+                  height="300"
+                />
+              </div>
               <div class="portfolio-content">
                 <h3 class="portfolio-caption">Taxi Service</h3>
                 <p class="portfolio-desc">Marketing</p>
               </div>
             </li>
             <li class="portfolio-item">
-              <img
-                class="portfolio-ill"
-                src="./images/portfolio/portfolio5.png"
-                alt="Screen Illustrations"
-                width="360"
-                height="300"
-              />
+              <div class="portfolio-cover-wrap">
+                <img
+                  class="portfolio-ill"
+                  src="./images/portfolio/portfolio5.png"
+                  alt="Screen Illustrations"
+                  width="360"
+                  height="300"
+                />
+              </div>
               <div class="portfolio-content">
                 <h3 class="portfolio-caption">Screen Illustrations</h3>
                 <p class="portfolio-desc">Design</p>
               </div>
             </li>
             <li class="portfolio-item">
-              <img
-                class="portfolio-ill"
-                src="./images/portfolio/portfolio6.png"
-                alt="Online Courses"
-                width="360"
-                height="300"
-              />
+              <div class="portfolio-cover-wrap">
+                <img
+                  class="portfolio-ill"
+                  src="./images/portfolio/portfolio6.png"
+                  alt="Online Courses"
+                  width="360"
+                  height="300"
+                />
+              </div>
               <div class="portfolio-content">
                 <h3 class="portfolio-caption">Online Courses</h3>
                 <p class="portfolio-desc">Marketing</p>
@@ -501,10 +522,11 @@
         </div>
       </div>
     </footer>
+
     <!-- Modal -->
     <div class="backdrop is-hidden">
       <div class="modal">
-        <button type="button" class="modal-close-btn">
+        <button type="button" class="modal-close-btn" aria-label="Close modal">
           <svg class="modal-close-icon" width="8" height="8">
             <use href="./images/icons-modal.svg#icon-close"></use>
           </svg>
@@ -512,10 +534,10 @@
 
         <p class="modal-title">Leave your contacts and we will call you back</p>
 
-        <form class="modal-form">
+        <form class="modal-form" autocomplete="off">
           <!-- Name -->
           <div class="modal-field">
-            <label class="modal-label" for="user-name">Name</label>
+            <label class="modal-label" for="user-name"> Name </label>
 
             <div class="modal-input-wrap">
               <input
@@ -523,6 +545,7 @@
                 type="text"
                 name="user-name"
                 id="user-name"
+                required
               />
 
               <svg class="modal-input-icon" width="18" height="24">
@@ -533,7 +556,7 @@
 
           <!-- Phone -->
           <div class="modal-field">
-            <label class="modal-label" for="user-phone">Phone</label>
+            <label class="modal-label" for="user-phone"> Phone </label>
 
             <div class="modal-input-wrap">
               <input
@@ -541,6 +564,7 @@
                 type="tel"
                 name="user-phone"
                 id="user-phone"
+                required
               />
 
               <svg class="modal-input-icon" width="18" height="24">
@@ -551,7 +575,7 @@
 
           <!-- Email -->
           <div class="modal-field">
-            <label class="modal-label" for="user-email">Email</label>
+            <label class="modal-label" for="user-email"> Email </label>
 
             <div class="modal-input-wrap">
               <input
@@ -559,6 +583,7 @@
                 type="email"
                 name="user-email"
                 id="user-email"
+                required
               />
 
               <svg class="modal-input-icon" width="18" height="24">
@@ -568,8 +593,8 @@
           </div>
 
           <!-- Comment -->
-          <div class="modal-field">
-            <label class="modal-label" for="user-comment">Comment</label>
+          <div class="modal-field modal-comment">
+            <label class="modal-label" for="user-comment"> Comment </label>
 
             <textarea
               class="modal-textarea"
@@ -579,7 +604,7 @@
             ></textarea>
           </div>
 
-          <!-- Agreement -->
+          <!-- Privacy Policy -->
           <div class="modal-checkbox">
             <input
               class="visually-hidden modal-check"
@@ -587,6 +612,7 @@
               name="user-privacy"
               id="user-privacy"
               value="true"
+              required
             />
 
             <label class="modal-check-text" for="user-privacy">
@@ -597,14 +623,98 @@
               </span>
 
               I accept the terms and conditions of the
-              <a class="privacy-link" href="">Privacy Policy</a>
+
+              <a class="privacy-link" href="#"> Privacy Policy </a>
             </label>
           </div>
 
-          <!-- Button -->
+          <!-- Submit -->
           <button class="modal-btn" type="submit">Send</button>
         </form>
       </div>
     </div>
+    <!--  end Modal -->
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu is-open">
+      <div class="mobile-menu-container">
+        <button type="button" class="mobile-menu-close" aria-label="Close menu">
+          <svg class="mobile-menu-close-icon" width="8" height="8">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+
+        <nav class="mobile-menu-nav">
+          <ul class="mobile-menu-list">
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link current" href="./index.html">
+                Studio
+              </a>
+            </li>
+
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link" href=""> Portfolio </a>
+            </li>
+
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link" href=""> Contacts </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="mobile-menu-bottom">
+          <address class="mobile-menu-address">
+            <ul class="mobile-menu-address-list">
+              <li class="mobile-menu-address-item">
+                <a class="mobile-menu-phone" href="tel:+110001111111">
+                  +11 (000) 111-11-11
+                </a>
+              </li>
+
+              <li class="mobile-menu-address-item">
+                <a class="mobile-menu-email" href="mailto:info@devstudio.com">
+                  info@devstudio.com
+                </a>
+              </li>
+            </ul>
+          </address>
+
+          <ul class="mobile-social-list">
+            <li class="mobile-social-item">
+              <a class="mobile-social-link" href="">
+                <svg class="mobile-social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </li>
+
+            <li class="mobile-social-item">
+              <a class="mobile-social-link" href="">
+                <svg class="mobile-social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-twitter"></use>
+                </svg>
+              </a>
+            </li>
+
+            <li class="mobile-social-item">
+              <a class="mobile-social-link" href="">
+                <svg class="mobile-social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+
+            <li class="mobile-social-item">
+              <a class="mobile-social-link" href="">
+                <svg class="mobile-social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!--end Mobile Menu -->
   </body>
 </html>
