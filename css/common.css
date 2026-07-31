@@ -88,10 +88,11 @@ img {
 
 .logo {
   margin-right: 76px;
-  font-family: Raleway;
+
+  font-family: 'Raleway', sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.33;
+  line-height: 1.17;
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
@@ -106,14 +107,20 @@ img {
 }
 /* endregion common style  */
 
-.sr-only {
+.sr-only,
+.visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
   padding: 0;
   margin: -1px;
+
   overflow: hidden;
+
   clip: rect(0, 0, 0, 0);
+  clip-path: inset(100%);
+
   white-space: nowrap;
+
   border: 0;
 }
