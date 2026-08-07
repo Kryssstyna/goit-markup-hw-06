@@ -1,5 +1,8 @@
+/* ================= HEADER ================= */
+
 .header {
   border-bottom: 1px solid #e7e9fc;
+
   box-shadow:
     0 1px 6px rgba(46, 47, 66, 0.08),
     0 1px 1px rgba(46, 47, 66, 0.16),
@@ -10,6 +13,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   min-height: 56px;
 }
 
@@ -22,7 +26,9 @@
   display: none;
 }
 
-.menu-open-btn {
+/* ================= MOBILE MENU BUTTON ================= */
+
+.mobile-menu-open-btn {
   padding: 0;
 
   display: flex;
@@ -31,10 +37,11 @@
 
   border: none;
   background-color: transparent;
+
   cursor: pointer;
 }
 
-.menu-open-icon {
+.mobile-menu-open-icon {
   fill: #2e2f42;
 }
 
@@ -45,12 +52,13 @@
     min-height: 72px;
   }
 
-  .menu-open-btn {
+  .mobile-menu-open-btn {
     display: none;
   }
 
   .header-nav {
     display: flex;
+
     margin-left: 120px;
     margin-right: auto;
   }
@@ -62,7 +70,9 @@
 
   .header-nav-link {
     position: relative;
+
     display: block;
+
     padding: 24px 0;
 
     font-weight: 500;
@@ -86,6 +96,7 @@
 
   .header-nav-link.current::after {
     content: '';
+
     position: absolute;
 
     left: 0;
@@ -95,6 +106,7 @@
     height: 4px;
 
     border-radius: 2px;
+
     background-color: #404bbf;
   }
 

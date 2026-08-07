@@ -58,6 +58,16 @@
             </li>
           </ul>
         </address>
+        <button
+          type="button"
+          class="mobile-menu-open-btn"
+          data-menu-open
+          aria-label="Open mobile menu"
+        >
+          <svg class="mobile-menu-open-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-menu"></use>
+          </svg>
+        </button>
       </div>
     </header>
     <!-- #region Header -->
@@ -154,6 +164,7 @@
               <img
                 class="team-ill"
                 src="./images/team/team-1.jpg"
+                srcset="./images/team/team-1x2.jpg 2x"
                 alt="Mark Guerrero"
                 width="264"
                 height="260"
@@ -200,6 +211,7 @@
               <img
                 class="team-ill"
                 src="./images/team/team-2.jpg"
+                srcset="./images/team/team-2x2.jpg 2x"
                 alt="Tom Ford"
                 width="264"
                 height="260"
@@ -246,6 +258,7 @@
               <img
                 class="team-ill"
                 src="./images/team/team-3.jpg"
+                srcset="./images/team/team-3x2.jpg 2x"
                 alt="Camila Garcia"
                 width="264"
                 height="260"
@@ -292,6 +305,7 @@
               <img
                 class="team-ill"
                 src="./images/team/team-4.jpg"
+                srcset="./images/team/team-4x2.jpg 2x"
                 alt="Daniel Wilson"
                 width="264"
                 height="260"
@@ -349,6 +363,7 @@
                 <img
                   class="portfolio-ill"
                   src="./images/portfolio/portfolio.jpg"
+                  srcset="./images/portfolio/project1x2.jpg 2x"
                   alt="Banking App"
                   width="360"
                   height="300"
@@ -364,6 +379,7 @@
                 <img
                   class="portfolio-ill"
                   src="./images/portfolio/portfolio2.png"
+                  srcset="./images/portfolio/project2x2.jpg 2x"
                   alt="Cashless Payment"
                   width="360"
                   height="300"
@@ -383,6 +399,7 @@
                 <img
                   class="portfolio-ill"
                   src="./images/portfolio/portfolio3.png"
+                  srcset="./images/portfolio/project3x2.jpg 2x"
                   alt="Meditation App"
                   width="360"
                   height="300"
@@ -398,6 +415,7 @@
                 <img
                   class="portfolio-ill"
                   src="./images/portfolio/portfolio4.png"
+                  srcset="./images/portfolio/project4x2.jpg 2x"
                   alt="Taxi Service"
                   width="360"
                   height="300"
@@ -413,6 +431,7 @@
                 <img
                   class="portfolio-ill"
                   src="./images/portfolio/portfolio5.png"
+                  srcset="./images/portfolio/project1x2.jpg 2x"
                   alt="Screen Illustrations"
                   width="360"
                   height="300"
@@ -428,6 +447,7 @@
                 <img
                   class="portfolio-ill"
                   src="./images/portfolio/portfolio6.png"
+                  srcset="./images/portfolio/project6x2.jpg 2x"
                   alt="Online Courses"
                   width="360"
                   height="300"
@@ -517,6 +537,88 @@
         </div>
       </div>
     </footer>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+      <div class="mobile-menu-container">
+        <button type="button" class="mobile-menu-close" aria-label="Close menu">
+          <svg class="mobile-menu-close-icon" width="8" height="8">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+
+        <nav class="mobile-menu-nav">
+          <ul class="mobile-menu-list">
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link current" href="./index.html">
+                Studio
+              </a>
+            </li>
+
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link" href=""> Portfolio </a>
+            </li>
+
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link" href=""> Contacts </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="mobile-menu-bottom">
+          <address class="mobile-menu-address">
+            <ul class="mobile-menu-address-list">
+              <li class="mobile-menu-address-item">
+                <a class="mobile-menu-phone" href="tel:+110001111111">
+                  +11 (000) 111-11-11
+                </a>
+              </li>
+
+              <li class="mobile-menu-address-item">
+                <a class="mobile-menu-email" href="mailto:info@devstudio.com">
+                  info@devstudio.com
+                </a>
+              </li>
+            </ul>
+          </address>
+
+          <ul class="mobile-social-list">
+            <li class="mobile-social-item">
+              <a class="mobile-social-link" href="">
+                <svg class="mobile-social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </li>
+
+            <li class="mobile-social-item">
+              <a class="mobile-social-link" href="">
+                <svg class="mobile-social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-twitter"></use>
+                </svg>
+              </a>
+            </li>
+
+            <li class="mobile-social-item">
+              <a class="mobile-social-link" href="">
+                <svg class="mobile-social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+
+            <li class="mobile-social-item">
+              <a class="mobile-social-link" href="">
+                <svg class="mobile-social-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!--end Mobile Menu -->
 
     <!-- Modal -->
     <div id="modal" class="backdrop is-hidden" data-modal>
@@ -629,87 +731,5 @@
       </div>
     </div>
     <!--  end Modal -->
-
-    <!-- Mobile Menu -->
-    <div class="mobile-menu is-open">
-      <div class="mobile-menu-container">
-        <button type="button" class="mobile-menu-close" aria-label="Close menu">
-          <svg class="mobile-menu-close-icon" width="8" height="8">
-            <use href="./images/icons.svg#icon-close"></use>
-          </svg>
-        </button>
-
-        <nav class="mobile-menu-nav">
-          <ul class="mobile-menu-list">
-            <li class="mobile-menu-item">
-              <a class="mobile-menu-link current" href="./index.html">
-                Studio
-              </a>
-            </li>
-
-            <li class="mobile-menu-item">
-              <a class="mobile-menu-link" href=""> Portfolio </a>
-            </li>
-
-            <li class="mobile-menu-item">
-              <a class="mobile-menu-link" href=""> Contacts </a>
-            </li>
-          </ul>
-        </nav>
-
-        <div class="mobile-menu-bottom">
-          <address class="mobile-menu-address">
-            <ul class="mobile-menu-address-list">
-              <li class="mobile-menu-address-item">
-                <a class="mobile-menu-phone" href="tel:+110001111111">
-                  +11 (000) 111-11-11
-                </a>
-              </li>
-
-              <li class="mobile-menu-address-item">
-                <a class="mobile-menu-email" href="mailto:info@devstudio.com">
-                  info@devstudio.com
-                </a>
-              </li>
-            </ul>
-          </address>
-
-          <ul class="mobile-social-list">
-            <li class="mobile-social-item">
-              <a class="mobile-social-link" href="">
-                <svg class="mobile-social-icon" width="24" height="24">
-                  <use href="./images/icons.svg#icon-instagram"></use>
-                </svg>
-              </a>
-            </li>
-
-            <li class="mobile-social-item">
-              <a class="mobile-social-link" href="">
-                <svg class="mobile-social-icon" width="24" height="24">
-                  <use href="./images/icons.svg#icon-twitter"></use>
-                </svg>
-              </a>
-            </li>
-
-            <li class="mobile-social-item">
-              <a class="mobile-social-link" href="">
-                <svg class="mobile-social-icon" width="24" height="24">
-                  <use href="./images/icons.svg#icon-facebook"></use>
-                </svg>
-              </a>
-            </li>
-
-            <li class="mobile-social-item">
-              <a class="mobile-social-link" href="">
-                <svg class="mobile-social-icon" width="24" height="24">
-                  <use href="./images/icons.svg#icon-linkedin"></use>
-                </svg>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <!--end Mobile Menu -->
   </body>
 </html>

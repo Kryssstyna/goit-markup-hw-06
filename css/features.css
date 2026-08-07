@@ -1,3 +1,5 @@
+/* ================= FEATURES ================= */
+
 .features {
   padding: 96px 0;
 }
@@ -16,11 +18,11 @@
   display: none;
 }
 
-.features-subtitle {
+.features-caption {
   margin-bottom: 8px;
 
-  font-size: 36px;
   font-weight: 700;
+  font-size: 36px;
   line-height: 1.11;
   letter-spacing: 0.02em;
   text-align: center;
@@ -28,7 +30,7 @@
   color: #2e2f42;
 }
 
-.features-text {
+.features-desc {
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -36,6 +38,8 @@
 
   color: #434455;
 }
+
+/* ================= TABLET ================= */
 
 @media screen and (min-width: 768px) {
   .features-list {
@@ -48,10 +52,12 @@
     width: calc((100% - 24px) / 2);
   }
 
-  .features-subtitle {
+  .features-caption {
     text-align: left;
   }
 }
+
+/* ================= DESKTOP ================= */
 
 @media screen and (min-width: 1158px) {
   .features {
@@ -73,22 +79,31 @@
     align-items: center;
 
     height: 112px;
-
     margin-bottom: 8px;
 
     border: 1px solid #8e8f99;
     border-radius: 4px;
 
-    background: #f4f4fd;
+    background-color: #f4f4fd;
   }
 
-  .features-subtitle {
-    font-size: 20px;
+  .features-caption {
+    margin-bottom: 8px;
+
     font-weight: 500;
+    font-size: 20px;
     line-height: 1.2;
+    letter-spacing: 0.02em;
+
+    text-align: left;
   }
 
-  .features-text {
+  .features-desc {
     font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+
+    color: #434455;
   }
 }

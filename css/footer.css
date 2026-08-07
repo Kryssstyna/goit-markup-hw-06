@@ -1,8 +1,9 @@
-
 .footer {
   background-color: #2e2f42;
   padding: 96px 0;
 }
+
+/* ================= MOBILE ================= */
 
 .footer-container {
   display: flex;
@@ -19,7 +20,7 @@
   display: inline-block;
   margin-bottom: 16px;
 
-  font-family: 'Raleway', sans-serif;
+  font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 18px;
   line-height: 1.17;
@@ -41,6 +42,9 @@
   letter-spacing: 0.02em;
 
   color: #f4f4fd;
+
+  /* исправление */
+  text-align: left;
 }
 
 /* ===== Social ===== */
@@ -64,6 +68,7 @@
 
 .footer-social-list {
   display: flex;
+  justify-content: center; /* исправление */
   gap: 16px;
 }
 
@@ -189,6 +194,7 @@
 
 @media screen and (min-width: 768px) {
   .footer-container {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: baseline;
@@ -210,6 +216,10 @@
 
   .footer-social-title {
     text-align: left;
+  }
+
+  .footer-social-list {
+    justify-content: flex-start;
   }
 
   .footer-subscribe-title {
