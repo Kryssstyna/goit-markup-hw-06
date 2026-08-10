@@ -13,12 +13,12 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-
-  min-height: 56px;
 }
 
 .header-logo {
+  display: block;
   margin-right: 0;
+  padding: 16px 0;
 }
 
 .header-nav,
@@ -29,11 +29,11 @@
 /* ================= MOBILE MENU BUTTON ================= */
 
 .mobile-menu-open-btn {
-  padding: 0;
-
   display: flex;
   justify-content: center;
   align-items: center;
+
+  padding: 0;
 
   border: none;
   background-color: transparent;
@@ -52,13 +52,16 @@
     min-height: 72px;
   }
 
+  .header-logo {
+    padding: 24px 0;
+  }
+
   .mobile-menu-open-btn {
     display: none;
   }
 
   .header-nav {
     display: flex;
-
     margin-left: 120px;
     margin-right: auto;
   }
@@ -70,7 +73,6 @@
 
   .header-nav-link {
     position: relative;
-
     display: block;
 
     padding: 24px 0;
@@ -96,7 +98,6 @@
 
   .header-nav-link.current::after {
     content: '';
-
     position: absolute;
 
     left: 0;
